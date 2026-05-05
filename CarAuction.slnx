@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CarAuction.Api/CarAuction.Api.csproj" />
+  <Project Path="CarAuction.Application/CarAuction.Application.csproj" Id="04f95953-d4bf-45a6-8581-2fca8141dd60" />
+  <Project Path="CarAuction.Domain/CarAuction.Domain.csproj" Id="65f54cbe-22a9-460f-bc36-a2759ae1fb17" />
+  <Project Path="CarAuction.Infrastructure/CarAuction.Infrastructure.csproj" Id="33fa510a-1707-4a91-bb94-c33a3fc8fdd1" />
+  <Project Path="CarAuction.Tests/CarAuction.Tests.csproj" Id="2626b7dd-c597-4987-a539-b121b409b8c5" />
+</Solution>

@@ -1,0 +1,15 @@
+D:\source\CarAuction\CarAuction.Application\bin\Debug\net10.0\CarAuction.Application.deps.json
+D:\source\CarAuction\CarAuction.Application\bin\Debug\net10.0\CarAuction.Application.dll
+D:\source\CarAuction\CarAuction.Application\bin\Debug\net10.0\CarAuction.Application.pdb
+D:\source\CarAuction\CarAuction.Application\bin\Debug\net10.0\CarAuction.Domain.dll
+D:\source\CarAuction\CarAuction.Application\bin\Debug\net10.0\CarAuction.Domain.pdb
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.csproj.AssemblyReference.cache
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.AssemblyInfoInputs.cache
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.AssemblyInfo.cs
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.csproj.CoreCompileInputs.cache
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAucti.D9227A94.Up2Date
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.dll
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\refint\CarAuction.Application.dll
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\CarAuction.Application.pdb
+D:\source\CarAuction\CarAuction.Application\obj\Debug\net10.0\ref\CarAuction.Application.dll
